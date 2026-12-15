@@ -1,10 +1,10 @@
 <div align="center">
 
-<h1>LadyWalk Odds Engine</h1>
+<h1>LadyWalk · Exchange engine in Rust</h1>
 
-**An open-source peer-to-peer betting exchange, built in public — designed to survive every question a principal engineer asks before signing off.**
+**Explore how a Rust exchange models orders, matching, ledger entries and settlement. The domain rules are isolated from storage.**
 
-The hard part of a betting platform is not a `POST /bets` endpoint. It is money correctness, concurrency under load, provable odds, exactly-once settlement, and adversarial clients. This repository is built from the *question set* and the *roadmap* rather than ahead of them: 66 design questions and 267 build issues, each tracked as a GitHub issue and each closed with a committed artefact — an ADR, a benchmark, or a test that fails against the pre-fix code.
+[Matching rules](crates/domain/src/matching.rs) · [Dependency checks](crates/domain/tests/dependency_purity.rs) · [Implementation status](#what-exists-today)
 
 <p>
 <a href="https://github.com/0xMudit/ladywalk-odds-engine/actions/workflows/ci.yml"><img src="https://github.com/0xMudit/ladywalk-odds-engine/actions/workflows/ci.yml/badge.svg" alt="CI status" /></a>
